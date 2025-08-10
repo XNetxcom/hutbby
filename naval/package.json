@@ -1,0 +1,31 @@
+{
+  "name": "revshare-token-tracker",
+  "version": "1.0.0",
+  "description": "Token tracker for RevShare.dev Latest Tokens section",
+  "main": "token_tracker.js",
+  "scripts": {
+    "start": "node token_tracker.js",
+    "track": "node token_tracker.js --mode once",
+    "track-continuous": "node token_tracker.js --mode continuous",
+    "show": "node token_tracker.js --mode show",
+    "dev": "node token_tracker.js --mode continuous --interval 60"
+  },
+  "keywords": [
+    "tokens",
+    "tracker",
+    "revshare",
+    "defi",
+    "solana"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^11.0.0",
+    "moment": "^2.29.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
